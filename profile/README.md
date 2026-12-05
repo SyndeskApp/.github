@@ -2,9 +2,11 @@
 
 # SynDesk
 
+![SynDesk — Keyboard, mouse and audio sharing](https://syndesk.app/syndesk-audio-share-en-813dab30d631.png)
+
 Share your keyboard, mouse, microphone, and system audio across computers.
 
-[Website](https://syndesk.app/en/) · [Download](https://syndesk.app/en/download/) · [Documentation](https://syndesk.app/en/docs/) · [中文官网](https://syndesk.app/)
+[Official website](https://syndesk.app/en/) · [Download](https://syndesk.app/en/download/) · [Documentation](https://syndesk.app/en/docs/) · [中文官网](https://syndesk.app/)
 
 SynDesk helps you keep multiple computers in one workspace. Control nearby computers with one keyboard and mouse, share clipboard content supported by your installed version, and configure microphone and system-audio sharing separately.
 

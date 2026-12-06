@@ -10,7 +10,7 @@ Share your keyboard, mouse, microphone, and system audio across computers.
 
 SynDesk helps you keep multiple computers in one workspace. Control nearby computers with one keyboard and mouse, share clipboard content supported by your installed version, and configure microphone and system-audio sharing separately.
 
-![SynDesk macOS settings, shown in Simplified Chinese](https://syndesk.app/images/app/settings.png)
+![SynDesk — Cross-platform workspace for macOS, Windows and Linux](https://syndesk.app/syndesk-share-en-9fbfa5a8f6f8.png)
 
 ## Start here
 
